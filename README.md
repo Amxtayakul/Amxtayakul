@@ -12,7 +12,4 @@ Bachelor of Science in Information Technology Junior Student. Cybersecurity Enth
 ![](https://streak-stats.demolab.com/?user=Amxtayakul&theme=calm_pink&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Amxtayakul&theme=calm_pink&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
----
-[![](https://komarev.com/ghpvc/?username=Amxtayakul&icon=0&color=10)](https://visitcount.itsvg.in)
-
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
